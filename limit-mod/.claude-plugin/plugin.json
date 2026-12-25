@@ -1,0 +1,1 @@
+{"name": "agent-huddle-limits", "version": "1.0.0", "description": "Schreibt den Verbrauch des Claude-Plans in eine lokale Datei, damit das Fenster Agent Huddle ihn zeigen kann."}
